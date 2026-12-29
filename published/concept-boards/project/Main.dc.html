@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The brief</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E5AA8}a:hover{color:#123c73}
+</style>
+</helmet>
+<div style="width: 1200px; height: 1640px; box-sizing: border-box; padding: 64px 72px; background: #F4F6FB; color: #14182B; font-family: 'Atkinson Hyperlegible', sans-serif; display: flex; flex-direction: column; gap: 36px">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: Fredoka, sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 2px; text-transform: uppercase; color: #C2410C">Design brief · draft 1 · for your edits</div>
+<h1 style="margin: 0; font-family: Fredoka, sans-serif; font-weight: 700; font-size: 56px; line-height: 1.05">A phone game that makes a 4-year-old want to learn letters and numbers</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; color: #3A4060; max-width: 960px">Before anything gets built, this pins down who it's for, what he must learn, the rules the experience has to follow, and how we'll know it's working. The three concept boards to the right are different worlds built on this same brief.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 24px">Who he is</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.5">Age 4. Bright and a very fast learner when something grabs him. Can't read yet. Plays on an <b>Android phone</b> only (no tablet, no touch laptop).</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 24px">Where he is now</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.5">
+<li>Mixes up the words "letter" and "number"</li>
+<li>Counting to 10 isn't steady yet</li>
+<li>Can't match number names to their symbols</li>
+<li>Doesn't know letter names or sounds yet</li>
+</ul>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 24px">What hooks him</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.5">
+<li>Halo, Star Wars, Pokémon, Zelda, pirates</li>
+<li>Costumes and characters</li>
+<li>Story: good guys vs. bad guys, pirate wars</li>
+<li>Funny moments (a snowball splat made him laugh)</li>
+</ul>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 28px">What he must learn, in priority order</h2>
+<span style="font-size: 15px; color: #5A6080">Targets are proposals: change them</span>
+</div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1fr); gap: 10px 18px; font-size: 17px; line-height: 1.4; align-items: start">
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #C2410C">1</b><b>Letter vs. number</b><span>Sorts any letter or digit correctly and uses both words right</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #C2410C">2</b><b>Counting 1 to 10 in order</b><span>Counts to 10 with no slips, three days in a row</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #C2410C">3</b><b>Counting objects ("how many?")</b><span>Touches each object once and knows the last number is the answer, up to 10</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #C2410C">4</b><b>Numerals 1 to 10</b><span>Hears "seven", finds 7, every time</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #1E5AA8">5</b><b>Letter sounds</b><span>15+ sounds solid, starting s a t p i n</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #1E5AA8">6</b><b>Letter names, upper and lower case</b><span>Learned alongside sounds, never instead of them</span>
+<b style="font-family: Fredoka, sans-serif; font-size: 26px; color: #6B7280">7</b><b>Later: first sounds and blending</b><span>"Sun starts with /s/", then c-a-t → cat</span>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 28px">Hard constraints</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.55">
+<li><b>Android phone, portrait, one thumb.</b> Big targets (thumb-sized or larger), at most 3 to 4 choices on screen.</li>
+<li><b>Zero reading.</b> Every instruction is spoken; a replay button is always there.</li>
+<li><b>Natural voice</b> with true phonics sounds ("mmm", a short "b", never "buh").</li>
+<li><b>One obvious next step</b>: a single giant button always starts the right activity.</li>
+<li><b>Works offline</b>, no ads, no purchases, no accounts.</li>
+<li><b>Original characters</b> inspired by his favourites, not copies of them.</li>
+<li><b>Grown-up controls</b> (progress, time limit) behind a gate he can't open.</li>
+</ul>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 28px">Experience rules</h2>
+<ol style="margin: 0; padding-left: 22px; font-size: 17px; line-height: 1.55">
+<li><b>Funny only when he's right.</b> Mistakes get a calm "try again" and nothing silly.</li>
+<li><b>Never stuck.</b> After two misses the answer glows and he taps it.</li>
+<li><b>Short loops, long story</b>: 30-second rounds, 3-minute missions, a weeks-long adventure.</li>
+<li><b>New on the surface, same underneath</b>: games change, the spoken words don't.</li>
+<li><b>Always say the category</b>: "the <i>letter</i> B", "the <i>number</i> 3".</li>
+<li><b>He's the hero</b>: his look, his crew, his choices.</li>
+<li><b>Hard to put down, easy to stop</b>: surprise rewards and cliffhangers, plus a calm end-of-day goodbye.</li>
+</ol>
+</div>
+</div>
+
+<div style="background: #14182B; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: Fredoka, sans-serif; font-size: 28px">Questions for you before we pick a direction</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 32px; font-size: 17px; line-height: 1.5">
+<span>1. How long should a sitting be: 10, 15 or 20 minutes?</span>
+<span>2. Will he play next to you, or mostly alone?</span>
+<span>3. How scary can the bad guys be? Goofy only, or a little menacing?</span>
+<span>4. Should the game say his name out loud?</span>
+<span>5. Does his school or preschool start with capitals or lowercase?</span>
+<span>6. Would talking to the phone (saying sounds aloud) be fun or frustrating?</span>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1640}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Battle.dc.html": {
+      "h": 1000,
+      "title": "8 · One battle, screen by screen",
+      "w": 1760,
+      "x": 2560,
+      "y": 2100
+    },
+    "Codes.dc.html": {
+      "h": 1900,
+      "title": "12 · Encoding and decoding, letters and numbers",
+      "w": 1400,
+      "x": 3320,
+      "y": 4300
+    },
+    "Compare.dc.html": {
+      "h": 1640,
+      "title": "5 · Compare and decide",
+      "w": 1200,
+      "x": 5120,
+      "y": 0
+    },
+    "ConceptA.dc.html": {
+      "h": 1640,
+      "title": "2 · Concept A: Star Pirates",
+      "w": 1200,
+      "x": 1280,
+      "y": 0
+    },
+    "ConceptB.dc.html": {
+      "h": 1640,
+      "title": "3 · Concept B: Hero Multiverse",
+      "w": 1200,
+      "x": 2560,
+      "y": 0
+    },
+    "ConceptC.dc.html": {
+      "h": 1640,
+      "title": "4 · Concept C: Letter Legends",
+      "w": 1200,
+      "x": 3840,
+      "y": 0
+    },
+    "Creatures.dc.html": {
+      "h": 1640,
+      "title": "7 · Art style: creature sheet",
+      "w": 1200,
+      "x": 1280,
+      "y": 2100
+    },
+    "Direction.dc.html": {
+      "h": 1640,
+      "title": "6 · Direction D: Monster Multiverse",
+      "w": 1200,
+      "x": 0,
+      "y": 2100
+    },
+    "Ladder.dc.html": {
+      "h": 1900,
+      "title": "11 · Difficulty ladder, spacing and session recipe",
+      "w": 1760,
+      "x": 1480,
+      "y": 4300
+    },
+    "Main.dc.html": {
+      "h": 1640,
+      "title": "1 · The brief",
+      "w": 1200,
+      "x": 0,
+      "y": 0
+    },
+    "Science.dc.html": {
+      "h": 1900,
+      "title": "10 · Learning science: principles to mechanics",
+      "w": 1400,
+      "x": 0,
+      "y": 4300
+    },
+    "Worlds.dc.html": {
+      "h": 1000,
+      "title": "9 · World backgrounds, take 2",
+      "w": 1760,
+      "x": 4400,
+      "y": 2100
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-05T20:45:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "t1": {
+      "kind": "title1",
+      "maxW": 6320,
+      "text": "Leif's learning game: brief and three world directions",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t2": {
+      "kind": "title1",
+      "maxW": 6160,
+      "text": "Round 2: everything is a battle, letter monsters across the multiverse",
+      "w": 240,
+      "x": 0,
+      "y": 1820
+    },
+    "t3": {
+      "kind": "title1",
+      "maxW": 4720,
+      "text": "Round 3: the learning engine underneath the battles",
+      "w": 240,
+      "x": 0,
+      "y": 4020
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "ConceptA.dc.html",
+    "ConceptB.dc.html",
+    "ConceptC.dc.html",
+    "Compare.dc.html",
+    "Direction.dc.html",
+    "Creatures.dc.html",
+    "Battle.dc.html",
+    "Worlds.dc.html",
+    "Science.dc.html",
+    "Ladder.dc.html",
+    "Codes.dc.html"
+  ],
+  "pages": [],
+  "title": "Leif's Learning Game: Concept Boards"
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>World backgrounds, take 2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;family=Andika:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#4C2A9E}a:hover{color:#331c6c}
+</style>
+</helmet>
+<div style="width: 1760px; height: 1000px; box-sizing: border-box; padding: 44px 56px; background: #1B1438; color: #FFFFFF; font-family: 'Atkinson Hyperlegible', sans-serif; display: flex; flex-direction: column; gap: 22px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: Fredoka, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 2px; text-transform: uppercase; color: #FFB37A">Backgrounds · take 2</div>
+<h1 style="margin: 0; font-family: Fredoka, sans-serif; font-weight: 700; font-size: 44px">Four worlds with depth</h1>
+</div>
+<span style="font-size: 16px; color: #D9D2F5; max-width: 700px; text-align: right">Layered scenery: soft, pale far layers, richer near layers and a lit stage for the monster. The bottom third stays calm so the answer buttons always pop.</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; flex: 1">
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<div style="border-radius: 36px; overflow: hidden; border: 10px solid #0E0A20; width: 340px; height: 690px; box-sizing: border-box">
+<svg width="320" height="670" viewBox="0 0 360 720" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="mv_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ED0E8"/><stop offset=".55" stop-color="#C9F1E6"/><stop offset="1" stop-color="#FFF1C4"/></linearGradient>
+<linearGradient id="mv_far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC8C9"/><stop offset="1" stop-color="#BFE0CF"/></linearGradient>
+<linearGradient id="mv_mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7BC96A"/><stop offset="1" stop-color="#4FA54E"/></linearGradient>
+<linearGradient id="mv_near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E8E3E"/><stop offset="1" stop-color="#2A6A33"/></linearGradient>
+<radialGradient id="mv_sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#FFF6C8" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="mv_stage" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C8F59A"/><stop offset="1" stop-color="#6DBE52"/></radialGradient>
+<linearGradient id="mv_calm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F4A2A" stop-opacity="0"/><stop offset=".35" stop-color="#1F4A2A" stop-opacity=".75"/><stop offset="1" stop-color="#163821"/></linearGradient>
+</defs>
+<rect width="360" height="720" fill="url(#mv_sky)"/>
+<circle cx="270" cy="150" r="120" fill="url(#mv_sun)"/>
+<g fill="#FFFFFF" opacity=".9"><ellipse cx="70" cy="110" rx="56" ry="20"/><ellipse cx="104" cy="96" rx="36" ry="24"/><ellipse cx="300" cy="230" rx="50" ry="16"/></g>
+<path d="M0 330 L60 250 L110 300 L170 220 L240 300 L300 240 L360 300 V420 H0Z" fill="url(#mv_far)"/>
+<path d="M0 380 Q70 320 150 360 T300 340 Q340 335 360 350 V470 H0Z" fill="url(#mv_mid)"/>
+<g><rect x="40" y="320" width="10" height="50" fill="#5A3A22"/><circle cx="45" cy="312" r="28" fill="#5DAE4F"/><circle cx="34" cy="304" r="12" fill="#7CCB66"/><rect x="306" y="300" width="10" height="60" fill="#5A3A22"/><circle cx="311" cy="292" r="32" fill="#58A84B"/><circle cx="300" cy="282" r="13" fill="#7CCB66"/></g>
+<path d="M0 450 Q90 410 180 440 T360 430 V720 H0Z" fill="url(#mv_near)"/>
+<ellipse cx="180" cy="470" rx="140" ry="30" fill="#2A6A33"/>
+<ellipse cx="180" cy="462" rx="132" ry="26" fill="url(#mv_stage)"/>
+<g><path d="M14 470 q10 -60 34 -70 q-4 40 -34 70Z" fill="#2E7D32"/><path d="M330 480 q-14 -56 -40 -64 q10 40 40 64Z" fill="#2E7D32"/><circle cx="34" cy="500" r="16" fill="#E53935"/><circle cx="28" cy="496" r="3" fill="#FFFFFF"/><circle cx="38" cy="502" r="3" fill="#FFFFFF"/><rect x="31" y="506" width="7" height="14" fill="#F4E9D8"/></g>
+<g transform="translate(110 296) scale(.72)"><path d="M150 46 C110 14 46 30 58 76 C70 112 146 100 148 146 C150 190 82 196 50 170" fill="none" stroke="#14301A" stroke-width="46" stroke-linecap="round"/><path d="M150 46 C110 14 46 30 58 76 C70 112 146 100 148 146 C150 190 82 196 50 170" fill="none" stroke="#3FB64A" stroke-width="35" stroke-linecap="round"/><path d="M138 34 C108 18 62 30 64 64" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".5"/><ellipse cx="156" cy="44" rx="26" ry="22" fill="#3FB64A" stroke="#14301A" stroke-width="5"/><circle cx="150" cy="36" r="12" fill="#FFFFFF" stroke="#14301A" stroke-width="4"/><circle cx="153" cy="37" r="6" fill="#14301A"/><circle cx="170" cy="34" r="10" fill="#FFFFFF" stroke="#14301A" stroke-width="4"/><circle cx="172" cy="35" r="5" fill="#14301A"/></g>
+<rect y="500" width="360" height="220" fill="url(#mv_calm)"/>
+<g font-family="Andika, sans-serif" font-weight="700" font-size="54" text-anchor="middle" fill="#283593"><rect x="22" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="70" y="657">m</text><rect x="132" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="180" y="657">s</text><rect x="242" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="290" y="657">t</text></g>
+</svg>
+</div>
+<b style="font-family: Fredoka, sans-serif; font-size: 22px">Monster Valley</b>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<div style="border-radius: 36px; overflow: hidden; border: 10px solid #0E0A20; width: 340px; height: 690px; box-sizing: border-box">
+<svg width="320" height="670" viewBox="0 0 360 720" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="ps_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F9E"/><stop offset=".45" stop-color="#E8789A"/><stop offset=".72" stop-color="#FFC47A"/></linearGradient>
+<linearGradient id="ps_sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E8FD0"/><stop offset="1" stop-color="#0B3C78"/></linearGradient>
+<radialGradient id="ps_sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF8D6"/><stop offset=".5" stop-color="#FFD27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFB36B" stop-opacity="0"/></radialGradient>
+<linearGradient id="ps_deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B07A4C"/><stop offset="1" stop-color="#7A4E2C"/></linearGradient>
+<linearGradient id="ps_calm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2C5A" stop-opacity="0"/><stop offset=".35" stop-color="#0B2C5A" stop-opacity=".75"/><stop offset="1" stop-color="#081F42"/></linearGradient>
+</defs>
+<rect width="360" height="720" fill="url(#ps_sky)"/>
+<circle cx="180" cy="330" r="130" fill="url(#ps_sun)"/>
+<circle cx="180" cy="340" r="44" fill="#FFF0B8"/>
+<g fill="#FFFFFF" opacity=".55"><circle cx="40" cy="60" r="1.6"/><circle cx="120" cy="40" r="1.4"/><circle cx="300" cy="70" r="1.8"/><circle cx="240" cy="30" r="1.2"/></g>
+<path d="M0 340 Q30 316 70 336 L90 340Z" fill="#8A4C7A" opacity=".7"/><path d="M270 338 Q300 300 340 330 L360 340Z" fill="#8A4C7A" opacity=".7"/>
+<g fill="#5A2E5E" opacity=".8"><path d="M240 320 V280 M240 282 q16 10 0 26Z" stroke="#5A2E5E" stroke-width="2"/><path d="M220 322 h40 l-6 10 h-28Z"/></g>
+<rect y="340" width="360" height="380" fill="url(#ps_sea)"/>
+<g fill="#FFE2A8" opacity=".8"><rect x="160" y="352" width="40" height="3" rx="1.5"/><rect x="150" y="366" width="60" height="3" rx="1.5"/><rect x="164" y="382" width="32" height="3" rx="1.5"/></g>
+<g stroke="#9ED8FF" stroke-width="3" fill="none" opacity=".6" stroke-linecap="round"><path d="M20 410 q12 -8 24 0"/><path d="M300 420 q12 -8 24 0"/><path d="M90 440 q12 -8 24 0"/><path d="M250 460 q12 -8 24 0"/></g>
+<path d="M30 520 L330 520 L350 470 L10 470Z" fill="#5A3A22"/>
+<path d="M10 470 L350 470 L330 520 L30 520Z" fill="url(#ps_deck)"/>
+<g stroke="#5A3A22" stroke-width="2" opacity=".6"><path d="M70 470 L60 520"/><path d="M130 470 L126 520"/><path d="M190 470 L190 520"/><path d="M250 470 L254 520"/><path d="M310 470 L318 520"/></g>
+<rect x="18" y="430" width="10" height="44" fill="#5A3A22"/><rect x="332" y="430" width="10" height="44" fill="#5A3A22"/><path d="M28 440 Q180 470 332 440" stroke="#E8D3A8" stroke-width="3" fill="none"/>
+<g transform="translate(122 300) scale(.7)"><path d="M78 178 V58 H118 A40 40 0 0 1 118 138 H78" fill="none" stroke="#3B0F0F" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 178 V58 H118 A40 40 0 0 1 118 138 H78" fill="none" stroke="#E53935" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 92 q26 2 22 22 q-12 -8 -24 -4z" fill="#FFB300" stroke="#3B0F0F" stroke-width="4"/><circle cx="128" cy="84" r="12" fill="#FFFFFF" stroke="#3B0F0F" stroke-width="4"/><circle cx="131" cy="85" r="6" fill="#3B0F0F"/><path d="M70 44 Q112 6 160 40 Q112 30 70 44Z" fill="#2B2420"/></g>
+<rect y="500" width="360" height="220" fill="url(#ps_calm)"/>
+<g font-family="Andika, sans-serif" font-weight="700" font-size="54" text-anchor="middle" fill="#283593"><rect x="22" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="70" y="657">b</text><rect x="132" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="180" y="657">n</text><rect x="242" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="290" y="657">p</text></g>
+</svg>
+</div>
+<b style="font-family: Fredoka, sans-serif; font-size: 22px">Pirate Seas</b>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<div style="border-radius: 36px; overflow: hidden; border: 10px solid #0E0A20; width: 340px; height: 690px; box-sizing: border-box">
+<svg width="320" height="670" viewBox="0 0 360 720" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="gw_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070420"/><stop offset=".6" stop-color="#1E0F55"/><stop offset="1" stop-color="#3A1C7A"/></linearGradient>
+<radialGradient id="gw_neb1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E040FB" stop-opacity=".55"/><stop offset="1" stop-color="#E040FB" stop-opacity="0"/></radialGradient>
+<radialGradient id="gw_neb2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#40C4FF" stop-opacity=".45"/><stop offset="1" stop-color="#40C4FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="gw_planet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB38A"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+<linearGradient id="gw_deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A6B8C"/><stop offset="1" stop-color="#2A3350"/></linearGradient>
+<linearGradient id="gw_calm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0828" stop-opacity="0"/><stop offset=".35" stop-color="#0B0828" stop-opacity=".75"/><stop offset="1" stop-color="#07051C"/></linearGradient>
+</defs>
+<rect width="360" height="720" fill="url(#gw_sky)"/>
+<ellipse cx="90" cy="180" rx="180" ry="110" fill="url(#gw_neb1)"/>
+<ellipse cx="290" cy="300" rx="160" ry="110" fill="url(#gw_neb2)"/>
+<g fill="#FFFFFF"><circle cx="30" cy="40" r="1.5"/><circle cx="80" cy="90" r="1"/><circle cx="150" cy="30" r="2"/><circle cx="210" cy="110" r="1.2"/><circle cx="320" cy="60" r="1.8"/><circle cx="260" cy="160" r="1"/><circle cx="40" cy="250" r="1.4"/><circle cx="330" cy="220" r="1.2"/><circle cx="120" cy="300" r="1"/><circle cx="190" cy="230" r="1.6"/></g>
+<circle cx="276" cy="120" r="46" fill="url(#gw_planet)"/>
+<ellipse cx="276" cy="124" rx="74" ry="14" fill="none" stroke="#FFE0B2" stroke-width="5" opacity=".8"/>
+<path d="M226 104 Q260 84 300 92" stroke="#FFFFFF" stroke-width="4" opacity=".35" fill="none" stroke-linecap="round"/>
+<g opacity=".7"><rect x="40" y="210" width="80" height="14" rx="7" fill="#6E7FA8"/><rect x="74" y="190" width="12" height="54" rx="4" fill="#8A9AC2"/><circle cx="80" cy="217" r="5" fill="#7DF9FF"/></g>
+<path d="M0 470 L60 430 H300 L360 470 V520 H0Z" fill="url(#gw_deck)"/>
+<path d="M60 430 H300" stroke="#7DF9FF" stroke-width="4" opacity=".9"/>
+<ellipse cx="180" cy="452" rx="110" ry="16" fill="#7DF9FF" opacity=".18"/>
+<g transform="translate(108 270) scale(.7)"><path d="M105 30 V10" stroke="#24313A" stroke-width="5"/><circle cx="105" cy="10" r="8" fill="#FF5252" stroke="#24313A" stroke-width="4"/><rect x="48" y="30" width="114" height="74" rx="26" fill="#C9D3DB" stroke="#24313A" stroke-width="5"/><circle cx="76" cy="66" r="12" fill="#7DF9FF" stroke="#24313A" stroke-width="4"/><circle cx="105" cy="58" r="12" fill="#7DF9FF" stroke="#24313A" stroke-width="4"/><circle cx="134" cy="66" r="12" fill="#7DF9FF" stroke="#24313A" stroke-width="4"/><rect x="60" y="108" width="90" height="66" rx="18" fill="#C9D3DB" stroke="#24313A" stroke-width="5"/><rect x="80" y="118" width="50" height="46" rx="10" fill="#1C2733"/><text x="105" y="157" text-anchor="middle" font-family="Andika, sans-serif" font-weight="700" font-size="42" fill="#FFCA28">3</text></g>
+<rect y="500" width="360" height="220" fill="url(#gw_calm)"/>
+<g font-family="Andika, sans-serif" font-weight="700" font-size="54" text-anchor="middle" fill="#283593"><rect x="22" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="70" y="657">5</text><rect x="132" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="180" y="657">3</text><rect x="242" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="290" y="657">8</text></g>
+</svg>
+</div>
+<b style="font-family: Fredoka, sans-serif; font-size: 22px">Galaxy War</b>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<div style="border-radius: 36px; overflow: hidden; border: 10px solid #0E0A20; width: 340px; height: 690px; box-sizing: border-box">
+<svg width="320" height="670" viewBox="0 0 360 720" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="hk_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EC8F2"/><stop offset=".6" stop-color="#DDEFF8"/><stop offset="1" stop-color="#F7E7C8"/></linearGradient>
+<linearGradient id="hk_far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9BFD6"/><stop offset="1" stop-color="#C8D8E4"/></linearGradient>
+<linearGradient id="hk_forest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F8A5A"/><stop offset="1" stop-color="#2B6844"/></linearGradient>
+<linearGradient id="hk_stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BFAE"/><stop offset="1" stop-color="#8E8270"/></linearGradient>
+<linearGradient id="hk_calm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2218" stop-opacity="0"/><stop offset=".35" stop-color="#2A2218" stop-opacity=".72"/><stop offset="1" stop-color="#1E1810"/></linearGradient>
+</defs>
+<rect width="360" height="720" fill="url(#hk_sky)"/>
+<g fill="#FFFFFF" opacity=".85"><ellipse cx="260" cy="90" rx="60" ry="18"/><ellipse cx="230" cy="78" rx="34" ry="22"/></g>
+<path d="M0 320 Q90 250 180 290 T360 270 V400 H0Z" fill="url(#hk_far)"/>
+<g fill="#8FA6C0"><rect x="196" y="200" width="70" height="70"/><rect x="186" y="170" width="22" height="100"/><rect x="254" y="170" width="22" height="100"/><path d="M186 170 l11 -24 l11 24Z M254 170 l11 -24 l11 24Z"/><rect x="220" y="150" width="22" height="60"/><path d="M220 150 l11 -30 l11 30Z"/></g>
+<path d="M231 120 v-14" stroke="#8FA6C0" stroke-width="2"/><path d="M231 106 l14 4 l-14 4Z" fill="#E53935"/>
+<g fill="url(#hk_forest)"><path d="M-10 420 L20 330 L50 420Z"/><path d="M30 420 L66 310 L102 420Z"/><path d="M260 420 L296 316 L332 420Z"/><path d="M310 420 L340 336 L370 420Z"/></g>
+<path d="M0 400 Q180 370 360 400 V720 H0Z" fill="#4E8A4A"/>
+<ellipse cx="180" cy="474" rx="146" ry="34" fill="#6B604F"/>
+<ellipse cx="180" cy="464" rx="140" ry="30" fill="url(#hk_stone)"/>
+<g stroke="#7A6E5C" stroke-width="2" opacity=".6" fill="none"><path d="M100 450 q20 10 40 2"/><path d="M200 470 q24 8 46 -2"/><path d="M150 482 q14 4 28 0"/></g>
+<g><rect x="34" y="380" width="6" height="90" fill="#5A3A22"/><path d="M40 384 h34 v44 l-17 -10 l-17 10Z" fill="#5B32C2"/><rect x="320" y="380" width="6" height="90" fill="#5A3A22"/><path d="M320 384 h-34 v44 l17 -10 l17 10Z" fill="#E53935"/></g>
+<g transform="translate(96 290) scale(.8)"><path d="M36 176 V96 Q36 62 70 62 Q104 62 104 96 V176 M104 96 Q104 62 138 62 Q172 62 172 96 V176" fill="none" stroke="#2A0D45" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 176 V96 Q36 62 70 62 Q104 62 104 96 V176 M104 96 Q104 62 138 62 Q172 62 172 96 V176" fill="none" stroke="#9C3FE0" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="76" r="14" fill="#FFFFFF" stroke="#2A0D45" stroke-width="4"/><circle cx="73" cy="78" r="7" fill="#2A0D45"/><circle cx="138" cy="76" r="14" fill="#FFFFFF" stroke="#2A0D45" stroke-width="4"/><circle cx="141" cy="78" r="7" fill="#2A0D45"/><path d="M82 118 Q104 140 126 118 Z" fill="#5A1020" stroke="#2A0D45" stroke-width="4"/></g>
+<rect y="500" width="360" height="220" fill="url(#hk_calm)"/>
+<g font-family="Andika, sans-serif" font-weight="700" font-size="54" text-anchor="middle" fill="#283593"><rect x="22" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="70" y="657">n</text><rect x="132" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="180" y="657">w</text><rect x="242" y="590" width="96" height="96" rx="22" fill="#FFFFFF"/><text x="290" y="657">m</text></g>
+</svg>
+</div>
+<b style="font-family: Fredoka, sans-serif; font-size: 22px">Hero Kingdom</b>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1760,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
